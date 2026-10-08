@@ -1,1 +1,1 @@
-User Requirements(User Requirements)
+User Requirements(https://github.com/Enes76441/Lan-Party/wiki/User-Requirements)
